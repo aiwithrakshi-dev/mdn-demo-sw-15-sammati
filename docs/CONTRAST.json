@@ -1,0 +1,32 @@
+[
+  {
+    "theme": "light",
+    "ratiosOnSurface": {
+      "ink": 17.76,
+      "ink-2": 6.83,
+      "primary": 11.67,
+      "seal": 5.75,
+      "met": 5.05,
+      "partly": 6.02,
+      "risk": 6.57,
+      "info": 6.89,
+      "line": 1.37,
+      "on-primary": 11.67
+    }
+  },
+  {
+    "theme": "dark",
+    "ratiosOnSurface": {
+      "ink": 14.77,
+      "ink-2": 7.66,
+      "primary": 8.6,
+      "seal": 8.11,
+      "met": 8.81,
+      "partly": 8.29,
+      "risk": 7.33,
+      "info": 8.32,
+      "line": 1.33,
+      "on-primary": 8.44
+    }
+  }
+]

@@ -1,0 +1,168 @@
+{
+  "routes": [
+    {
+      "path": "/"
+    },
+    {
+      "path": "/login"
+    },
+    {
+      "path": "/signup"
+    },
+    {
+      "path": "/forgot-password"
+    },
+    {
+      "path": "/reset-password/:token"
+    },
+    {
+      "path": "/invite/:token"
+    },
+    {
+      "path": "/n/:orgSlug/:propertySlug"
+    },
+    {
+      "path": "/rights/:orgSlug"
+    },
+    {
+      "path": "/preferences/:orgSlug"
+    },
+    {
+      "path": "/demo-sites/:slug"
+    },
+    {
+      "path": "/law-pack"
+    },
+    {
+      "path": "/privacy"
+    },
+    {
+      "path": "/terms"
+    },
+    {
+      "path": "/app"
+    },
+    {
+      "path": "/app/onboarding"
+    },
+    {
+      "path": "/app/settings"
+    },
+    {
+      "path": "/app/design-system"
+    },
+    {
+      "path": "/admin"
+    },
+    {
+      "path": "/app/properties"
+    },
+    {
+      "path": "/app/properties/:id"
+    },
+    {
+      "path": "/app/scans"
+    },
+    {
+      "path": "/app/scans/:id"
+    },
+    {
+      "path": "/app/data-map"
+    },
+    {
+      "path": "/app/data-map/:id"
+    },
+    {
+      "path": "/app/notices"
+    },
+    {
+      "path": "/app/notices/:id"
+    },
+    {
+      "path": "/app/consents"
+    },
+    {
+      "path": "/app/consents/:id"
+    },
+    {
+      "path": "/app/requests"
+    },
+    {
+      "path": "/app/requests/:id"
+    },
+    {
+      "path": "/app/processors"
+    },
+    {
+      "path": "/app/processors/:id"
+    },
+    {
+      "path": "/app/incidents"
+    },
+    {
+      "path": "/app/incidents/:id"
+    },
+    {
+      "path": "/app/retention"
+    },
+    {
+      "path": "/app/retention/:id"
+    },
+    {
+      "path": "/app/children"
+    },
+    {
+      "path": "/app/children/:id"
+    },
+    {
+      "path": "/app/safeguards"
+    },
+    {
+      "path": "/app/safeguards/:id"
+    },
+    {
+      "path": "/app/obligations"
+    },
+    {
+      "path": "/app/obligations/:id"
+    },
+    {
+      "path": "/app/documents"
+    },
+    {
+      "path": "/app/documents/:id"
+    },
+    {
+      "path": "/app/activity"
+    },
+    {
+      "path": "/app/activity/:id"
+    },
+    {
+      "path": "/app/team"
+    },
+    {
+      "path": "/app/team/:id"
+    },
+    {
+      "path": "/admin/law-pack",
+      "title": "Platform administration"
+    },
+    {
+      "path": "/admin/tracker-catalogue",
+      "title": "Platform administration"
+    },
+    {
+      "path": "/admin/organizations",
+      "title": "Platform administration"
+    },
+    {
+      "path": "/admin/users",
+      "title": "Platform administration"
+    },
+    {
+      "path": "/admin/system",
+      "title": "Platform administration"
+    }
+  ]
+}

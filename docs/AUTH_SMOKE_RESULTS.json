@@ -1,0 +1,25 @@
+{
+  "scope": "Disposable fictional account retained; none of the seven demo accounts locked or reset.",
+  "results": [
+    {
+      "test": "Disposable signup",
+      "pass": true
+    },
+    {
+      "test": "Reset succeeds once and replay fails",
+      "pass": true
+    },
+    {
+      "test": "Old password fails and new password authenticates",
+      "pass": true
+    },
+    {
+      "test": "Forwarded HTTPS cookie uses HttpOnly, Secure, SameSite=None",
+      "pass": true
+    },
+    {
+      "test": "Five failed attempts lock account; sixth remains locked",
+      "pass": true
+    }
+  ]
+}

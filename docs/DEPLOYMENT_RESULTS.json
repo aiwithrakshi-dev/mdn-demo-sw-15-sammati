@@ -1,0 +1,69 @@
+{
+  "url": "https://sammati-hvleu8gu.manus.space",
+  "visibility": "owner",
+  "scope": "Deployed API smoke only; private page gate and fresh browser acceptance not probed.",
+  "checks": [
+    {
+      "name": "health",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login owner@kiranamart.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login privacy@kiranamart.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login engineer@kiranamart.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login legal@kiranamart.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login owner@arogya.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login owner@pragati.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "login admin@sammati.demo",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    },
+    {
+      "name": "public notice PDF",
+      "pass": false,
+      "error": "HTTP Error 403: Forbidden",
+      "status": "blocked before app assertion"
+    }
+  ],
+  "status": "blocked",
+  "reason": "Default Python HTTP client received Cloudflare 1010; standard browser user-agent reached HTTP 401 private API gateway. protectPrivateApi=true, visibility=owner, publicPaths=[] confirmed. No gateway protection was disabled or bypassed.",
+  "publishedConsole": "Server listening on port 3000",
+  "apiAuth": {
+    "protectPrivateApi": true,
+    "visibility": "owner",
+    "publicPaths": []
+  }
+}

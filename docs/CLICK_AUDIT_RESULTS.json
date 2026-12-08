@@ -1,0 +1,126 @@
+{
+  "scope": "Navigation, theme switch and command dialog smoke test across seven accounts. NOT the Section 14 click-every-control crawler; no destructive/control-option exhaustion or disposable-per-role fixture.",
+  "results": [
+    {
+      "email": "owner@kiranamart.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "privacy@kiranamart.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "engineer@kiranamart.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "legal@kiranamart.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "owner@arogya.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "owner@pragati.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/app",
+        "/app/data-map",
+        "/app/consents",
+        "/app/requests",
+        "/app/incidents",
+        "/app/properties",
+        "/app/notices",
+        "/app/processors",
+        "/app/obligations",
+        "/app/documents"
+      ],
+      "themeChanged": true
+    },
+    {
+      "email": "admin@sammati.demo",
+      "status": "pass",
+      "errors": [],
+      "routes": [
+        "/admin",
+        "/admin/organizations",
+        "/admin/users",
+        "/admin/law-pack",
+        "/admin/system"
+      ],
+      "themeChanged": true
+    }
+  ]
+}

@@ -1,0 +1,6274 @@
+[
+  {
+    "route": "/",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-360-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-360-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-360-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-360-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-360-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-360-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-360-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-360-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-360-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-360-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-360-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-360-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-360-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-360-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-360-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-360-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-360-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-360-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-360-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-360-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-360-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-360-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-360-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-360-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-360-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-360-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-360-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-360-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-360-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-360-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-360-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 360,
+    "height": 740,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-360-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-390-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-390-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-390-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-390-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-390-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-390-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-390-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-390-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-390-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-390-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-390-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-390-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-390-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-390-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-390-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-390-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-390-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-390-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-390-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-390-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-390-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-390-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-390-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-390-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-390-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-390-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-390-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-390-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-390-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-390-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-390-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-390-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-768-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-768-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-768-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-768-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-768-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-768-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-768-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-768-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-768-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-768-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-768-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-768-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-768-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-768-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-768-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-768-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-768-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-768-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-768-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-768-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-768-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-768-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-768-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-768-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-768-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-768-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-768-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-768-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-768-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-768-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-768-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 768,
+    "height": 1024,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-768-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1024-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1024-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1024-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1024-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1024-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1024-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1024-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1024-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1024-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1024-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1024-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1024-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1024-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1024-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1024-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1024-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1024-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1024-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1024-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1024-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1024-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1024-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1024-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1024-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1024-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1024-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1024-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1024-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1024-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1024-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1024-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1024,
+    "height": 768,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1024-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1280-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1280-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1280-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1280-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1280-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1280-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1280-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1280-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1280-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1280-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1280-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1280-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1280-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1280-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1280-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1280-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1280-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1280-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1280-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1280-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1280-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1280-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1280-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1280-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1280-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1280-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1280-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1280-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1280-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1280-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1280-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1280,
+    "height": 800,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1280-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1440-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1440-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1440-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1440-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1440-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1440-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1440-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1440-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1440-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1440-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1440-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1440-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1440-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1440-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1440-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1440-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1440-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1440-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1440-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1440-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1440-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1440-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1440-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1440-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1440-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1440-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1440-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1440-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1440-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1440-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1440-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1440-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1920-dark.png"
+  },
+  {
+    "route": "/app",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1920-dark.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1920-dark.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1920-dark.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1920-dark.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1920-dark.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1920-dark.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1920-dark.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1920-dark.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1920-dark.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1920-dark.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1920-dark.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1920-dark.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1920-dark.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1920-dark.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1920-dark.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1920-dark.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1920-dark.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1920-dark.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1920-dark.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1920-dark.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1920-dark.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1920-dark.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1920-dark.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1920-dark.png"
+  },
+  {
+    "route": "/login",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1920-dark.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1920-dark.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1920-dark.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1920-dark.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1920-dark.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1920-dark.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1920,
+    "height": 1080,
+    "theme": "dark",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1920-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-360-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-360-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-360-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-360-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-360-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-360-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-360-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-360-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-360-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-360-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-360-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-360-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-360-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-360-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-360-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-360-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-360-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-360-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-360-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-360-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-360-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-360-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-360-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-360-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-360-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-360-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-360-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-360-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-360-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-360-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-360-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 360,
+    "height": 740,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-360-light.png"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-390-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-390-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-390-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-390-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-390-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-390-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-390-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-390-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-390-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-390-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-390-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-390-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-390-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-390-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-390-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-390-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-390-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-390-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-390-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-390-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-390-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-390-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-390-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-390-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-390-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-390-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-390-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-390-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-390-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-390-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-390-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-390-light.png"
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-768-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-768-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-768-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-768-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-768-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-768-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-768-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-768-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-768-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-768-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-768-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-768-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-768-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-768-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-768-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-768-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-768-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-768-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-768-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-768-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-768-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-768-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-768-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-768-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-768-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-768-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-768-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-768-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-768-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-768-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-768-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 768,
+    "height": 1024,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-768-light.png"
+  },
+  {
+    "route": "/",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1024-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1024-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1024-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1024-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1024-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1024-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1024-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1024-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1024-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1024-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1024-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1024-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1024-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1024-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1024-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1024-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1024-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1024-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1024-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1024-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1024-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1024-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1024-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1024-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1024-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1024-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1024-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1024-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1024-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1024-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1024-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1024,
+    "height": 768,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1024-light.png"
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1280-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1280-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1280-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1280-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1280-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1280-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1280-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1280-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1280-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1280-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1280-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1280-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1280-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1280-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1280-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1280-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1280-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1280-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1280-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1280-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1280-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1280-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1280-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1280-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1280-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1280-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1280-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1280-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1280-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1280-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1280-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1280,
+    "height": 800,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1280-light.png"
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1440-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1440-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1440-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1440-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1440-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1440-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1440-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1440-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1440-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1440-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1440-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1440-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1440-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1440-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1440-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1440-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1440-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1440-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1440-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1440-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1440-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1440-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1440-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1440-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1440-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1440-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1440-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1440-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1440-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1440-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1440-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1440-light.png"
+  },
+  {
+    "route": "/",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_-1920-light.png"
+  },
+  {
+    "route": "/app",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app-1920-light.png"
+  },
+  {
+    "route": "/app/activity",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_activity-1920-light.png"
+  },
+  {
+    "route": "/app/children",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_children-1920-light.png"
+  },
+  {
+    "route": "/app/consents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_consents-1920-light.png"
+  },
+  {
+    "route": "/app/data-map",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_data-map-1920-light.png"
+  },
+  {
+    "route": "/app/design-system",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_design-system-1920-light.png"
+  },
+  {
+    "route": "/app/documents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_documents-1920-light.png"
+  },
+  {
+    "route": "/app/incidents",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_incidents-1920-light.png"
+  },
+  {
+    "route": "/app/notices",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_notices-1920-light.png"
+  },
+  {
+    "route": "/app/obligations",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_obligations-1920-light.png"
+  },
+  {
+    "route": "/app/onboarding",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_onboarding-1920-light.png"
+  },
+  {
+    "route": "/app/processors",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_processors-1920-light.png"
+  },
+  {
+    "route": "/app/properties",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_properties-1920-light.png"
+  },
+  {
+    "route": "/app/requests",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_requests-1920-light.png"
+  },
+  {
+    "route": "/app/retention",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_retention-1920-light.png"
+  },
+  {
+    "route": "/app/safeguards",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_safeguards-1920-light.png"
+  },
+  {
+    "route": "/app/scans",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_scans-1920-light.png"
+  },
+  {
+    "route": "/app/settings",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_settings-1920-light.png"
+  },
+  {
+    "route": "/app/team",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_app_team-1920-light.png"
+  },
+  {
+    "route": "/demo-sites/arogya-labs",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_arogya-labs-1920-light.png"
+  },
+  {
+    "route": "/demo-sites/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_kirana-mart-1920-light.png"
+  },
+  {
+    "route": "/demo-sites/pragati-kids",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_demo-sites_pragati-kids-1920-light.png"
+  },
+  {
+    "route": "/forgot-password",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_forgot-password-1920-light.png"
+  },
+  {
+    "route": "/law-pack",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_law-pack-1920-light.png"
+  },
+  {
+    "route": "/login",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_login-1920-light.png"
+  },
+  {
+    "route": "/n/kirana-mart/store",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_n_kirana-mart_store-1920-light.png"
+  },
+  {
+    "route": "/preferences/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_preferences_kirana-mart-1920-light.png"
+  },
+  {
+    "route": "/privacy",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_privacy-1920-light.png"
+  },
+  {
+    "route": "/rights/kirana-mart",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_rights_kirana-mart-1920-light.png"
+  },
+  {
+    "route": "/signup",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_signup-1920-light.png"
+  },
+  {
+    "route": "/terms",
+    "width": 1920,
+    "height": 1080,
+    "theme": "light",
+    "layout": {
+      "overflow": false,
+      "scrollWidth": 1920,
+      "bad": []
+    },
+    "violations": [],
+    "errors": [],
+    "screenshot": "docs/screenshots/matrix/_terms-1920-light.png"
+  }
+]

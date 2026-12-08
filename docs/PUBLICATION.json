@@ -1,0 +1,13 @@
+{
+  "status": "published",
+  "version_id": "37a12d87a33164bfbd4ff29874c76431ccb1bcf1",
+  "url": "https://sammati-hvleu8gu.manus.space",
+  "visibility": "owner",
+  "publishedReceiptAt": "2026-12-03T16:30:18Z",
+  "platformSettings": {
+    "analyticsEnabled": false,
+    "hideManusBadge": true,
+    "verifiedBy": "GET config read-back",
+    "publishedPageVerified": false
+  }
+}

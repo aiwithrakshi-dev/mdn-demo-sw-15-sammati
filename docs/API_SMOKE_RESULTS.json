@@ -1,0 +1,216 @@
+{
+  "at": "2026-12-03T16:02:27.659Z",
+  "base": "local managed runtime",
+  "scope": "Finite smoke tests, not exhaustive Section 14 audit. Fictional audit workspace retained; no production rows deleted.",
+  "auditWorkspace": "audit-sandbox-b1b267f6-7d5857",
+  "propertyId": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+  "requestId": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+  "results": [
+    {
+      "name": "Demo login owner@kiranamart.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "owner",
+        "organization": "Kirana Mart"
+      }
+    },
+    {
+      "name": "Demo login privacy@kiranamart.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "privacy_lead",
+        "organization": "Kirana Mart"
+      }
+    },
+    {
+      "name": "Demo login engineer@kiranamart.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "engineer",
+        "organization": "Kirana Mart"
+      }
+    },
+    {
+      "name": "Demo login legal@kiranamart.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "legal_reviewer",
+        "organization": "Kirana Mart"
+      }
+    },
+    {
+      "name": "Demo login owner@arogya.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "owner",
+        "organization": "Arogya Labs"
+      }
+    },
+    {
+      "name": "Demo login owner@pragati.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "owner",
+        "organization": "Pragati Kids"
+      }
+    },
+    {
+      "name": "Demo login admin@sammati.demo",
+      "status": "pass",
+      "evidence": {
+        "role": "platform_admin",
+        "organization": "Kirana Mart"
+      }
+    },
+    {
+      "name": "Cross-tenant resource returns 404",
+      "status": "pass",
+      "evidence": {
+        "resourceId": "273654d0-a520-4bba-9ba2-ce51866e9db3"
+      }
+    },
+    {
+      "name": "Engineer cannot create a notice",
+      "status": "pass",
+      "evidence": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "Your role cannot create this resource."
+        }
+      }
+    },
+    {
+      "name": "Owner cannot access admin console",
+      "status": "pass",
+      "evidence": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "Only a platform administrator can view this console."
+        }
+      }
+    },
+    {
+      "name": "Platform admin console persists organizations",
+      "status": "pass",
+      "evidence": {
+        "kind": "overview",
+        "summary": {
+          "organizations": 5,
+          "users": 8,
+          "lawPacks": 1,
+          "obligations": 12
+        },
+        "items": [],
+        "limitations": "This console is read-only. Law-pack editing, tracker-catalogue management, job runs and simulated outbox are not implemented."
+      }
+    },
+    {
+      "name": "Published notice cannot be patched or regenerated",
+      "status": "pass",
+      "evidence": {
+        "id": "4181fdf9-ad67-4293-844d-5c2bcbbf112f"
+      }
+    },
+    {
+      "name": "Unknown public key returns 404",
+      "status": "pass",
+      "evidence": {
+        "error": {
+          "code": "PROPERTY_NOT_FOUND",
+          "message": "Banner configuration not found."
+        }
+      }
+    },
+    {
+      "name": "Unknown property cannot receive another notice",
+      "status": "pass",
+      "evidence": {
+        "error": {
+          "code": "PROPERTY_NOT_FOUND",
+          "message": "The requested property was not found."
+        }
+      }
+    },
+    {
+      "name": "Foreign consent Origin rejected",
+      "status": "pass",
+      "evidence": {
+        "status": 403
+      }
+    },
+    {
+      "name": "Signup creates authenticated persistent workspace",
+      "status": "pass",
+      "evidence": {
+        "organization": "7d58571f-6fb0-48e1-962a-f41f3255c0ef",
+        "slug": "audit-sandbox-b1b267f6-7d5857"
+      }
+    },
+    {
+      "name": "Property creation and API reload persist",
+      "status": "pass",
+      "evidence": {
+        "kind": "website",
+        "demoPath": "/demo-sites/kirana-mart",
+        "slug": "audit-site",
+        "publicKey": "audit-b1b267f6",
+        "verified": true,
+        "createdBy": "58215ae3-e787-4b8c-bfa1-94b364701667",
+        "id": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+        "title": "Audit sample property b1b267f6",
+        "description": "",
+        "status": "draft",
+        "source": "User entry",
+        "createdAt": "2026-12-03T16:01:59.000Z",
+        "updatedAt": "2026-12-03T16:01:59.000Z"
+      }
+    },
+    {
+      "name": "Fresh property ledger accepts and verifies four events",
+      "status": "pass",
+      "evidence": {
+        "valid": true,
+        "chains": [
+          {
+            "propertyId": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+            "valid": true,
+            "events": 4,
+            "headHash": "e2062b5c3e3ae6afc9877018ac50fb4feff7fb629182e1a54301176a1826bc70",
+            "brokenAt": null
+          }
+        ],
+        "checkedAt": "2026-12-03T16:02:07.990Z"
+      }
+    },
+    {
+      "name": "Existing Kirana ledger integrity",
+      "status": "fail",
+      "error": "Error: {\"valid\":false,\"chains\":[{\"propertyId\":\"273654d0-a520-4bba-9ba2-ce51866e9db3\",\"valid\":false,\"events\":1200,\"headHash\":\"GENESIS\",\"brokenAt\":\"80318ab9-5598-4e73-9233-9ce4c0c062f7\"}],\"checkedAt\":\"2026-12-03T16:02:10.246Z\"}"
+    },
+    {
+      "name": "Public rights OTP produces verified clocks and tasks",
+      "status": "pass",
+      "evidence": {
+        "reference": "SM-931EBDC1B9",
+        "taskCount": 1,
+        "statutoryDays": 90
+      }
+    },
+    {
+      "name": "Request closure requires tasks and encrypted response",
+      "status": "pass",
+      "evidence": {
+        "id": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+        "status": "closed",
+        "responseSummary": "A response has been recorded for the verified principal."
+      }
+    },
+    {
+      "name": "Hosted English notice PDF is a real PDF",
+      "status": "pass",
+      "evidence": {
+        "bytes": 25965
+      }
+    }
+  ]
+}

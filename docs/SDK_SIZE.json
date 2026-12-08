@@ -1,0 +1,6 @@
+{
+  "bytes": 9020,
+  "gzipBytes": 3173,
+  "compression": "Node zlib gzipSync default (level 6)",
+  "timing": "unmeasured"
+}

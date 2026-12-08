@@ -1,0 +1,2 @@
+import {useEffect} from 'react';
+export function useBanner(publicKey?:string){useEffect(()=>{if(!publicKey)return;document.getElementById('sammati-sdk-host')?.remove();const script=document.createElement('script');script.src='/sdk/v1/sammati.js';script.dataset.sammatiKey=publicKey;script.dataset.sammatiApi='/api/v1';script.async=true;document.body.appendChild(script);return()=>{script.remove();document.getElementById('sammati-sdk-host')?.remove();document.querySelectorAll('[data-sammati-host]').forEach(e=>e.remove())}},[publicKey])}

@@ -1,0 +1,66 @@
+{
+  "before": {
+    "propertyId": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+    "requestId": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+    "requestStatus": "closed",
+    "chainValid": true,
+    "eventCount": 4,
+    "headHash": "e2062b5c3e3ae6afc9877018ac50fb4feff7fb629182e1a54301176a1826bc70",
+    "pdfValid": true,
+    "databaseRows": [
+      {
+        "id": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+        "org_id": "7d58571f-6fb0-48e1-962a-f41f3255c0ef",
+        "kind": "properties",
+        "status": "draft"
+      },
+      {
+        "id": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+        "org_id": "7d58571f-6fb0-48e1-962a-f41f3255c0ef",
+        "kind": "requests",
+        "status": "closed"
+      }
+    ],
+    "databaseEvents": [
+      {
+        "total": 4
+      }
+    ]
+  },
+  "after": {
+    "propertyId": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+    "requestId": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+    "requestStatus": "closed",
+    "chainValid": true,
+    "eventCount": 4,
+    "headHash": "e2062b5c3e3ae6afc9877018ac50fb4feff7fb629182e1a54301176a1826bc70",
+    "pdfValid": true,
+    "databaseRows": [
+      {
+        "id": "f9cdf806-553c-491f-9ff6-cc49327ccf61",
+        "org_id": "7d58571f-6fb0-48e1-962a-f41f3255c0ef",
+        "kind": "properties",
+        "status": "draft"
+      },
+      {
+        "id": "1638f4fa-fcb2-4c31-8e71-f1f955b45b93",
+        "org_id": "7d58571f-6fb0-48e1-962a-f41f3255c0ef",
+        "kind": "requests",
+        "status": "closed"
+      }
+    ],
+    "databaseEvents": [
+      {
+        "total": 4
+      }
+    ]
+  },
+  "match": true,
+  "scope": "Actual managed dev-server restart, read-only API and direct managed SQL checks. PDFs re-render from saved content; durable object storage not implemented.",
+  "restartReceipt": {
+    "managedCommand": "web",
+    "generation": 4,
+    "pid": 27396,
+    "readyAt": "2026-12-03T16:18:07.788Z"
+  }
+}

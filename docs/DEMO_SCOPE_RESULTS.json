@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "kirana-mart",
+    "actualKey": "kirana-public",
+    "expectedKey": "kirana-public",
+    "pass": true
+  },
+  {
+    "slug": "arogya-labs",
+    "actualKey": "arogya-public",
+    "expectedKey": "arogya-public",
+    "pass": true
+  },
+  {
+    "slug": "pragati-kids",
+    "actualKey": "pragati-public",
+    "expectedKey": "pragati-public",
+    "pass": true
+  }
+]

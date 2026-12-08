@@ -1,0 +1,17 @@
+# Decisions
+
+- Use the provisioned MySQL database, never an external service. Development/testing/publication share that database; test identities are fictional and retained.
+- Custom `sm_session` uses random tokens stored as database hashes. HTTPS uses `SameSite=None; Secure` for embedded Preview; plain HTTP tests use separate handling. `MANUS_JWT_SECRET` is used for domain-separated principal hashing and AES-GCM derivation, not for signing these custom sessions. No secret value is committed.
+- Legal summaries are guidance only; official text and counsel review remain necessary. Generated English/Kannada/Hindi text requires review and is not legally certified.
+- Design skills were cloned locally for review. Skills-page import is unavailable through this session's tools, so no account-library installation is claimed.
+- Hosted demo URLs resolve only to their canonical public keys. Screenshot review exposed an audit property's duplicate `demoPath` taking over a storefront URL; canonical-key selection repaired it, and all three mappings were rechecked in `DEMO_SCOPE_RESULTS.json`.
+- Published notices are immutable in the application API. Approval needs completed review and an independent author/approver; exact property notice lookup returns 404 rather than falling back to a sibling property.
+- Newly appended four-event audit chains verify. The legacy Kirana seed chain fails and remains preserved as evidence. Do not rewrite or delete old consent rows to manufacture acceptance. Export it and request explicit approval before a fictional-workspace reset; correct seed append order and date distribution before any approved reseed.
+- Public preferences lack OTP ownership verification. This is a release blocker for real principals; use fictional data only. Per-process append locks and public rate limiting do not imply distributed correctness.
+- Real public PDFs are rendered with Chromium from saved notice content. Reopening after restart proves regeneration, not durable managed file storage.
+- Navigation smoke, route-matrix checks, screenshots and API-orchestrated recordings are labelled by their actual scope. No exhaustive click audit, thirteen-category UI pass, score of nine, performance compliance, or production readiness is claimed.
+- Complete Section 18 clauses remain unchecked. Release documentation describes a partial implementation and names the exact next steps; publication is not production acceptance. Initial Agent publication is private unless the receipt states otherwise, and public visibility remains the user's choice.
+
+The original 448-case route matrix flagged 178 cases. Four root defects were repaired: phone dismiss accessible name (WCAG 4.1.2), source-version text opacity/contrast (1.4.3), keyboard focusable data-map scroller (2.1.1), and phone settings tabs wrapping instead of clipping. The 42 auth-route wait timeouts were a harness selector defect: those page headings are not inside main. The corrected heading selector still runs the same axe/layout checks; it does not suppress app errors. Before-repair JSON/captures are retained and only flagged cases are retested.
+
+After fixing the harness, all 42 authentication cases ran and exposed a fifth shared defect: prose links were distinguishable only by colour. Underline was added to auth subtitle/legal links (WCAG 1.4.1), and only those 42 cases were rerun. This is a new finding, not a suppressed timeout.

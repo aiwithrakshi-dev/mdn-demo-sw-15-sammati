@@ -1,0 +1,53 @@
+[
+  {
+    "screenshot": "01-landing",
+    "route": "/"
+  },
+  {
+    "screenshot": "02-dashboard",
+    "route": "/app"
+  },
+  {
+    "screenshot": "03-scan-results",
+    "route": "/app/scans/1b2455a4-3d07-4e8f-ada8-f6d99a538ada"
+  },
+  {
+    "screenshot": "04-data-map",
+    "route": "/app/data-map"
+  },
+  {
+    "screenshot": "05-kannada-notice",
+    "route": "/n/kirana-mart/store"
+  },
+  {
+    "screenshot": "07-ledger-chain",
+    "route": "/app/consents"
+  },
+  {
+    "screenshot": "08-request-clock",
+    "route": "/app/requests/466a8768-9832-47b2-bf05-10f468e1cbaa"
+  },
+  {
+    "screenshot": "10-design-system",
+    "route": "/app/design-system"
+  },
+  {
+    "screenshot": "09-breach-clocks",
+    "route": "/app/incidents/24d5a7c5-74f3-430f-83c7-3b07349d11cb"
+  },
+  {
+    "screenshot": "06-phone-banner",
+    "route": "/demo-sites/kirana-mart"
+  },
+  {
+    "recording": "banner-to-ledger.webm",
+    "analyticsBeforeConsent": false,
+    "analyticsAfterOptionalConsent": true,
+    "withdrawalNote": "Already-executed JS cannot be undone; future tagged loads are blocked."
+  },
+  {
+    "recording": "scan-to-published-notice.webm",
+    "noticeId": "72ae81b3-4310-4e74-9897-52cd4337e0cb",
+    "scope": "Actual backend transitions displayed in UI; review content uses translated generator output without legal certification."
+  }
+]
